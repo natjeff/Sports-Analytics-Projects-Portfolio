@@ -12,3 +12,16 @@ https://colab.research.google.com/drive/1Gw6KLCt4N3itMWCAF_shrkUfml-XfjjJ?usp=sh
 Statistics Final Project:
 This is my personal statistics project that dives into what stats lead to NBA teams making the playoffs. It covers numerous statistical methods. 
 http://rpubs.com/natjeff/1427086 
+
+Skills I have worked on while completing these projects:
+- Coding in Python
+- Coding in R
+- Creating effective visualizations
+
+
+I hope you find my work interesting!
+
+Contact me: 
+
+Email: natjeff@iu.edu
+LinkedIN: https://www.linkedin.com/in/nathanael-jeffries-455296268/ 
